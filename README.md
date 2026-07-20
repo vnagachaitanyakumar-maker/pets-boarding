@@ -129,8 +129,8 @@ The website is optimized for:
 ### Connect with Me
 
 - GitHub: https://github.com/vnagachaitanyakumar-maker
-- LinkedIn: *(Add your LinkedIn profile here)*
-
+- LinkedIn: (https://www.linkedin.com/in/%20v-naga-chaitanya-kumar-9a6b1038b)
+-gmail:vnagachaitanyakumar@gmail.com
 ---
 
 ## ⭐ Support
