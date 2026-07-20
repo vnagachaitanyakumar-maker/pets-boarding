@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book your pet's stay at Canine Pets Home Day Care in Hyderabad. Choose your preferred date and time slot for trusted home-style pet care." />
+  <meta property="og:title" content="Canine Pets Home Day Care - Slot Booking" />
+  <meta property="og:description" content="Book your pet's stay online. Choose a date and time slot for trusted home-style pet care in Hyderabad." />
+  <meta property="og:type" content="website" />
+  <title>Canine Pets Home Day Care - Slot Booking</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/booking.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header class="navbar sticky">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Canine Pets Home Day Care</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="booking.html" class="active">Slot Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="announcement-bar" role="status" aria-live="polite">
+    <div class="announcement-track">
+      <span>Canine Pets Home Day Care - Monday to Saturday 9:00 AM to 10:00 PM - Sunday Closed - Book Your Pet's Slot Today</span>
+      <span>Canine Pets Home Day Care - Monday to Saturday 9:00 AM to 10:00 PM - Sunday Closed - Book Your Pet's Slot Today</span>
+    </div>
+  </div>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <span>Slot Booking</span>
+        <h2>Book Your Pet's Stay</h2>
+      </div>
+
+      <div class="info-card reveal" style="margin-bottom:22px;">
+        <p><strong>Available Days</strong> Monday - Saturday</p>
+        <p><strong>Working Hours</strong> 9:00 AM - 10:00 PM</p>
+        <p><strong>Closed</strong> Sunday</p>
+      </div>
+
+      <form id="bookingForm" class="form-grid reveal" action="https://formspree.io/f/xqevbkep" method="POST">
+        <div>
+          <label for="ownerName">Owner Name</label>
+          <input type="text" id="ownerName" name="ownerName" placeholder="Owner Name" required />
+        </div>
+        <div>
+          <label for="phoneNumber">Phone Number</label>
+          <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Phone Number" required />
+        </div>
+        <div>
+          <label for="bookingEmail">Email</label>
+          <input type="email" id="bookingEmail" name="email" placeholder="Email" required />
+        </div>
+        <div>
+          <label for="petName">Pet Name</label>
+          <input type="text" id="petName" name="petName" placeholder="Pet Name" required />
+        </div>
+
+        <div>
+          <label for="petType">Pet Type</label>
+          <select id="petType" name="petType" required>
+            <option value="">Select Pet Type</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Others</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="petAge">Pet Age</label>
+          <input type="text" id="petAge" name="petAge" placeholder="Pet Age" required />
+        </div>
+
+        <div>
+          <label for="petSize">Pet Size</label>
+          <select id="petSize" name="petSize" required>
+            <option value="">Select Pet Size</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="bookingDate">Booking Date</label>
+          <input type="date" id="bookingDate" name="bookingDate" required />
+        </div>
+
+        <div>
+          <label for="timeSlot">Time Slot</label>
+          <select id="timeSlot" name="timeSlot" required>
+            <option value="">Select date first</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="specialInstructions">Special Instructions</label>
+          <textarea id="specialInstructions" name="specialInstructions" rows="4" placeholder="Special Instructions"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full">Submit Booking</button>
+      </form>
+
+      <div id="bookingMessage" class="message" aria-live="polite"></div>
+    </div>
+
+    <div id="successPopup" class="popup" aria-hidden="true">
+      <div class="popup-box">
+        <h3>Your slot has been booked successfully!</h3>
+        <p style="margin:10px 0 18px;">We've received your booking details. We'll contact you shortly to confirm.</p>
+        <button class="btn btn-primary" id="closePopup">Okay</button>
+      </div>
+    </div>
+    <a id="whatsappFloat" class="whatsapp-float"
+      href="https://wa.me/919959325544?text=Hello%20Canine%20Pets%20Home%20Day%20Care%2C%20I%20want%20to%20book%20a%20slot%20for%20my%20pet."
+      target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+      <span class="whatsapp-icon">💬</span>
+    </a>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Canine Pets Home Day Care</h3>
+        <p>Safe home-style care for your beloved pets.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <ul class="social-links">
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Canine Pets Home Day Care. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+
+</html>
